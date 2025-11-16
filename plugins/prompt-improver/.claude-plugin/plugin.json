@@ -1,0 +1,16 @@
+{
+  "name": "prompt-improver",
+  "version": "1.0.0",
+  "description": "Analyzes and suggests improvements to your prompts for better Claude interactions",
+  "author": {
+    "name": "Severity1",
+    "email": "plugins@severity1.dev"
+  },
+  "category": "productivity",
+  "commands": [
+    {
+      "name": "improve-prompt",
+      "description": "Analyze a prompt and suggest improvements for clarity, specificity, and effectiveness"
+    }
+  ]
+}
