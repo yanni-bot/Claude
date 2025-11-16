@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-marketplace",
+  "version": "1.0.0",
+  "description": "Severity1's curated collection of Claude Code plugins for enhanced development workflows",
+  "owner": {
+    "name": "Severity1",
+    "email": "plugins@severity1.dev"
+  },
+  "plugins": []
+}
